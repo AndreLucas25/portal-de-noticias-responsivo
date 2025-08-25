@@ -1,0 +1,16 @@
+header {
+  padding-top: 1.25rem;
+  nav {
+    display: flex;
+    justify-content: space-between;
+
+    div{
+      display: flex;
+      gap: .5rem;
+
+      h2{
+        font: var(--h2);
+      }
+    }
+  }
+}

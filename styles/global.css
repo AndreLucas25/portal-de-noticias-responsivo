@@ -1,0 +1,57 @@
+*::after, 
+*::before{
+   box-sizing: border-box;
+}
+
+*{
+  padding: 0;
+  margin: 0;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root{
+  /*Cores*/
+  --brand-color-light: #60A5FA;
+  --brand-color-dark: #1D4ED8;
+
+  --bg-color: #0F172A;
+  --stroke-color: #1E293B;
+
+  --text-color-primary: #F1F5F9;
+  --text-color-secondary: #CBD5E1;
+
+  /*Fonte*/
+  --ff-sans: "Archivo", sans-serif;
+
+  --h1: 800 1.5rem/135% var(--ff-sans);
+  --h2: 800 1rem/140% var(--ff-sans);
+  --h3: 800 .875rem/140% var(--ff-sans);
+  --span: 600 .875rem/145% var(--ff-sans);
+  --p-: 400 .875rem/160% var(--ff-sans);
+}
+
+body{
+  background-color: var(--bg-color);
+  font-family: var(--ff-sans);
+  color: var(--text-color-primary);
+}
+
+.container{
+  padding-inline: 2rem;
+}
+
+.desktop-only{
+  display: initial;
+}
+
+@media (width < 80em){
+  .container{
+  padding-inline: 1rem;
+}
+.desktop-only{
+  display: none;
+}
+}
+
