@@ -1,6 +1,7 @@
 header {
-  padding-top: 1.25rem;
-  nav {
+  
+  #primary{
+    padding-block: 1.25rem;
     display: flex;
     justify-content: space-between;
 
@@ -11,6 +12,18 @@ header {
       h2{
         font: var(--h2);
       }
+    }
+  }
+
+  #secondary{
+    padding-block: .875rem;
+    display: flex;
+    justify-content: space-between;
+    border-block: 1px solid var(--stroke-color);
+    
+    a{
+      text-decoration: none;
+      color: var(--text-color-secondary);
     }
   }
 }
