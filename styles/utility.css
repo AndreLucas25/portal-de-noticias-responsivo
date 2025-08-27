@@ -1,0 +1,25 @@
+.grid{
+  display: grid;
+}
+
+.grid-cols{
+  grid-template-columns: 1fr 1fr;
+}
+
+@media (width < 80em){
+  .grid-cols{
+  grid-template-columns: 1fr;
+}
+}
+
+.gap-16{
+  gap: 1rem;
+}
+
+.text-lg{
+  font: var(--h3);
+}
+
+.text-xl{
+  font: var(--h1);
+}

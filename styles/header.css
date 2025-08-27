@@ -1,5 +1,6 @@
 header {
-  
+  margin-bottom: 3rem;
+
   #primary{
     padding-block: 1.25rem;
     display: flex;
@@ -25,5 +26,12 @@ header {
       text-decoration: none;
       color: var(--text-color-secondary);
     }
+
+    a:hover{
+      color: var(--brand-color-light);
+    }
   }
 }
+
+
+
