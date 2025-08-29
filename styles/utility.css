@@ -1,25 +1,38 @@
-.grid{
+.flex {
+  display: flex;
+}
+
+.grid {
   display: grid;
 }
 
-.grid-cols{
+.grid-cols {
   grid-template-columns: 1fr 1fr;
 }
 
-@media (width < 80em){
-  .grid-cols{
-  grid-template-columns: 1fr;
-}
+@media (width < 80em) {
+  .grid-cols {
+    grid-template-columns: 1fr;
+  }
 }
 
-.gap-16{
+.gap-16 {
   gap: 1rem;
 }
 
-.text-lg{
+.gap-0-25 {
+  gap: .25rem;
+}
+
+.text-lg {
   font: var(--h3);
 }
 
-.text-xl{
+.text-2lg {
+  font: var(--h3);
+}
+
+
+.text-xl {
   font: var(--h1);
 }

@@ -22,14 +22,6 @@ header {
     justify-content: space-between;
     border-block: 1px solid var(--stroke-color);
     
-    a{
-      text-decoration: none;
-      color: var(--text-color-secondary);
-    }
-
-    a:hover{
-      color: var(--brand-color-light);
-    }
   }
 }
 

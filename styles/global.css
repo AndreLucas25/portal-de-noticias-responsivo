@@ -30,11 +30,13 @@
   --h3: 800 .875rem/140% var(--ff-sans);
   --span: 600 .875rem/145% var(--ff-sans);
   --p-: 400 .875rem/160% var(--ff-sans);
+  --text: 400 1rem/140% var(--ff-sans);
 }
 
 body {
   background-color: var(--bg-color);
   font-family: var(--ff-sans);
+  font: var(--text);
   color: var(--text-color-primary);
   overflow-x: hidden;
 }
@@ -47,17 +49,6 @@ body {
   display: initial;
 }
 
-@media (width < 80em) {
-  .container {
-    padding-inline: 1.5rem;
-    margin-inline: auto;
-  }
-
-  .desktop-only {
-    display: none;
-  }
-}
-
 .content-tag {
   display: inline-block;
   font: 400 .55rem/145% var(--ff-sans);
@@ -67,4 +58,32 @@ body {
   border-radius: .25rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-color-secondary);
+}
+
+a:hover {
+  color: var(--brand-color-light);
+}
+
+main {
+  gap: 5rem;
+}
+
+@media (width < 80em) {
+  .container {
+    padding-inline: 1.5rem;
+    margin-inline: auto;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  main {
+    gap: 2rem;
+  }
 }
