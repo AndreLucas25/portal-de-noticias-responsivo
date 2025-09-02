@@ -1,25 +1,28 @@
-section header{
-    border-top: 1px solid var(--stroke-color);
-    padding-top: .75rem;
-    justify-content: space-between;
-    margin-bottom: 0;
-    h3{
-      color: var(--text-color-secondary);
+section header {
+  border-top: 1px solid var(--stroke-color);
+  padding-top: .75rem;
+  padding-bottom: 1.5rem;
+  justify-content: space-between;
+  margin-bottom: 0;
+
+  h3 {
+    color: var(--text-color-secondary);
+  }
+
+  a {
+    gap: .25rem;
+
+    span {
+      background-image: url(../assets/icons/ArrowRight.svg);
+      width: 1rem;
+      height: 1rem;
     }
 
-    a{
-      gap: .25rem;
-      span{
-        background-image: url(../assets/icons/ArrowRight.svg);
-        width: 1rem;
-        height: 1rem;
-      }
-
-      &:hover span{
-        background-image: url(../assets/icons/ArrowRight-hover.svg);
-      }
+    &:hover span {
+      background-image: url(../assets/icons/ArrowRight-hover.svg);
     }
   }
+}
 
 #featured {
   img {
@@ -54,7 +57,7 @@ section header{
       & h2 {
         margin-top: .5rem;
 
-        on{
+        on {
           display: none;
         }
       }
@@ -106,45 +109,54 @@ section header{
         & h2 {
           margin-top: .5rem;
 
-         on{
-          display: initial;
-         }
+          on {
+            display: initial;
+          }
         }
       }
     }
   }
 }
 
-#mais-lidas{
-  
-  div{
-    padding-block: 1.5rem;
+#mais-lidas {
+
+  div {
+    padding-bottom: 1.5rem;
     grid-auto-flow: column;
-    
-    figure{
+
+    figure {
       position: relative;
       gap: .5rem;
-      img{
+
+      img {
         height: 10rem;
       }
 
-      .content-tag{
+      .content-tag {
         position: absolute;
         top: .5rem;
         left: .5rem;
       }
 
-      p{
+      p {
         padding: .25rem;
       }
     }
   }
 }
 
-@media (width <= 80em) {
-  #mais-lidas{
-  div {
-    grid-auto-flow: row;
+@media (width <=80em) {
+  #mais-lidas {
+    div {
+      grid-auto-flow: row;
+    }
+  }
+
+  #Destaques-de-IA {
+  img {
+    width: 80px;
+    height: 80px;
   }
 }
 }
+

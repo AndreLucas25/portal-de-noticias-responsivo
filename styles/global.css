@@ -49,6 +49,10 @@ body {
   display: initial;
 }
 
+.mobile-only{
+    display: none;
+  }
+
 .content-tag {
   display: inline-block;
   font: 400 .55rem/145% var(--ff-sans);
@@ -81,6 +85,10 @@ main {
 
   .desktop-only {
     display: none;
+  }
+
+  .mobile-only{
+    display: initial;
   }
 
   main {

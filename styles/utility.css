@@ -20,6 +20,14 @@
   gap: 1rem;
 }
 
+.gap-32{
+  gap: 2rem;
+}
+
+.gap-05{
+  gap: .5rem;
+}
+
 .gap-0-25 {
   gap: .25rem;
 }
@@ -29,10 +37,19 @@
 }
 
 .text-2lg {
-  font: var(--h3);
+  font: var(--h2);
 }
-
 
 .text-xl {
   font: var(--h1);
+}
+
+.text{
+  font-size: .875rem;
+  line-height: 160%;
+  color: var(--text-color-secondary);
+}
+
+.mt{
+  margin-top: .5rem;
 }
