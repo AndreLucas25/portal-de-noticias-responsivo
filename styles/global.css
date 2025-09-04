@@ -42,16 +42,17 @@ body {
 }
 
 .container {
-  padding-inline: 10rem;
+  max-width: 1290px;
+  margin-inline: auto;
 }
 
 .desktop-only {
   display: initial;
 }
 
-.mobile-only{
-    display: none;
-  }
+.mobile-only {
+  display: none;
+}
 
 .content-tag {
   display: inline-block;
@@ -79,7 +80,7 @@ main {
 
 @media (width < 80em) {
   .container {
-    padding-inline: 1.5rem;
+    padding-inline: 1rem;
     margin-inline: auto;
   }
 
@@ -87,7 +88,7 @@ main {
     display: none;
   }
 
-  .mobile-only{
+  .mobile-only {
     display: initial;
   }
 
